@@ -19,7 +19,9 @@ This is the complete list of the supported sites and apps:
 1. Acasa
 1. Acorn
 1. Ada
+1. Adafruit
 1. Adfly
+1. AdGuard
 1. Adobe
 1. AdvCash
 1. Airbnb
@@ -111,7 +113,8 @@ This is the complete list of the supported sites and apps:
 1. Club Penguin Rewritten
 1. CNET Download
 1. Codeanywhere
-1. Codecademy
+1. Codeacademy
+1. Codeberg
 1. CodeChef
 1. Codeforces
 1. Codenvy
@@ -166,6 +169,7 @@ This is the complete list of the supported sites and apps:
 1. DocuSign
 1. Doodle
 1. Draft
+1. Drawpile
 1. Dribbble
 1. Dropbox
 1. Dropmark
@@ -221,6 +225,7 @@ This is the complete list of the supported sites and apps:
 1. Gearbest
 1. Geni
 1. Geocaching
+1. GetContact
 1. Gfycat
 1. Giant Bomb
 1. GitHub
@@ -321,6 +326,7 @@ This is the complete list of the supported sites and apps:
 1. Libre.fm
 1. LinkedIn
 1. Linktree
+1. Linus Tech TipsF
 1. Listia
 1. LiveJournal
 1. Lobsters
@@ -330,6 +336,7 @@ This is the complete list of the supported sites and apps:
 1. Lucky Patcher Forum
 1. Lufthansa
 1. Lumosity
+1. Lutris
 1. Lyft
 1. MacUpdate
 1. Magoosh
@@ -375,6 +382,7 @@ This is the complete list of the supported sites and apps:
 1. Microsoft Account
 1. Microsoft Office 365
 1. MindMeister
+1. Minecraft
 1. Mint
 1. MixCloud
 1. Mixlr
@@ -406,11 +414,13 @@ This is the complete list of the supported sites and apps:
 1. New York Times
 1. Nextdoor
 1. Nexus Mods
+1. NiceHash
 1. Nike+
 1. Nintendo
 1. Njalla
 1. NoIP
 1. NordPass
+1. NordVPN
 1. The Noun Project
 1. Novation Music
 1. NOW TV
@@ -418,6 +428,7 @@ This is the complete list of the supported sites and apps:
 1. NS1
 1. nTask
 1. Nvidia
+1. O'Reilly
 1. Octopus
 1. Odnoklassniki
 1. OkCupid
@@ -426,6 +437,7 @@ This is the complete list of the supported sites and apps:
 1. OpenDNS
 1. OpenInvest
 1. OpenShift
+1. OpenStreetMaps
 1. Outlook
 1. Overcast.fm
 1. Overleaf
@@ -458,6 +470,7 @@ This is the complete list of the supported sites and apps:
 1. ProductHunt
 1. Proto.io
 1. ProtonMail
+1. ProtonVPN
 1. Put.io
 1. Python Package Index (PyPI)
 1. Rail Europe
@@ -471,6 +484,7 @@ This is the complete list of the supported sites and apps:
 1. RedPen.io
 1. Remember The Milk
 1. Revolut
+1. Riot Games
 1. Rockstar Games Social Club
 1. Rosetta Stone
 1. Rotten Tomatoes
@@ -505,6 +519,7 @@ This is the complete list of the supported sites and apps:
 1. Stripe
 1. Stronghold Kingdoms
 1. StumbleUpon
+1. Surfshark
 1. SurveyMonkey
 1. Taiga
 1. TeamViewer
@@ -536,6 +551,7 @@ This is the complete list of the supported sites and apps:
 1. UPS
 1. Uptime Robot
 1. Usersnap
+1. Viber
 1. Vimeo
 1. Vine
 1. VK/ВКонтакте
@@ -549,8 +565,10 @@ This is the complete list of the supported sites and apps:
 1. Western Union
 1. WhatsApp
 1. Wikipedia
+1. Windscribe
 1. Wish
 1. Wix
+1. Wizards of the Coast
 1. WolframAlpha.com
 1. WordPress.com
 1. XDA Developers
