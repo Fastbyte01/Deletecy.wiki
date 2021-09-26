@@ -18,6 +18,7 @@ This is the complete list of the supported sites and apps:
 1. Academia
 1. Acasa
 1. Acorn
+1. Acronis
 1. Ada
 1. Adafruit
 1. Adfly
@@ -26,6 +27,7 @@ This is the complete list of the supported sites and apps:
 1. AdvCash
 1. Airbnb
 1. Airdroid
+1. Algolia
 1. Alibaba
 1. Aliexpress
 1. Amara
@@ -166,6 +168,7 @@ This is the complete list of the supported sites and apps:
 1. Discourse
 1. Discshop.fi
 1. Disqus
+1. Disroot
 1. DNSimple
 1. Dock.io
 1. Docker
@@ -218,6 +221,7 @@ This is the complete list of the supported sites and apps:
 1. Flipboard
 1. Flixster
 1. Floatplane
+1. FontAwesome
 1. Foursquare
 1. FreeCodeCamp
 1. Freelancer
@@ -276,11 +280,13 @@ This is the complete list of the supported sites and apps:
 1. Houzz
 1. HowLongToBeat
 1. HP
+1. HTC
 1. Huddle
 1. Hulu
 1. Humble Bundle
 1. ICQ
 1. IFTTT
+1. Intel
 1. ImageShack
 1. IMDb
 1. Imgur
@@ -314,6 +320,7 @@ This is the complete list of the supported sites and apps:
 1. Keybase.io
 1. Khan Academy
 1. Kickstarter
+1. Kinguin
 1. Kit.co
 1. Klarna
 1. Koingo Software
@@ -403,6 +410,7 @@ This is the complete list of the supported sites and apps:
 1. MusicBrainz
 1. My Fitness Pal
 1. MyAnimeList
+1. MyESET
 1. MyFRITZ!
 1. MySpace
 1. Namecheap
@@ -444,6 +452,7 @@ This is the complete list of the supported sites and apps:
 1. OpenShift
 1. OpenStreetMaps
 1. Outlook
+1. Out of Milk
 1. OVHcloud UK
 1. Overcast.fm
 1. Overleaf
@@ -467,6 +476,7 @@ This is the complete list of the supported sites and apps:
 1. Pluralsight
 1. Pocket
 1. Pocoyo Club
+1. Pokemon Go
 1. Podio
 1. Porkbun
 1. Postale.io
@@ -498,10 +508,13 @@ This is the complete list of the supported sites and apps:
 1. Runescape
 1. RunKeeper
 1. Ryanair
+1. SamMobile
 1. Samsung Account
 1. Scribd
+1. Seagate
 1. Sedo
 1. Sellfy
+1. Shein
 1. Shopify
 1. Shutterstock
 1. Simplenote
@@ -514,9 +527,12 @@ This is the complete list of the supported sites and apps:
 1. Snapchat
 1. SoloLearn
 1. Songkick
+1. Sonos
 1. SoundCloud
 1. SourceForge
+1. Speedtest.net
 1. Spotify
+1. Spreadshirt
 1. Stack Overflow / Stack Exchange Accounts
 1. Starbucks
 1. Statcounter
@@ -588,6 +604,7 @@ This is the complete list of the supported sites and apps:
 1. YouTube
 1. YoYo Games
 1. Yummly
+1. Zalando
 1. Zapier
 1. Zendesk
 1. Zenkit
