@@ -1,6 +1,6 @@
 # Supported sites
 
-Deletecy supports, for now, 500+ sites and apps.
+Deletecy supports, for now, 600+ sites and apps.
 
 This is the complete list of the supported sites and apps:
 1. /e/
