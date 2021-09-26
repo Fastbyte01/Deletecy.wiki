@@ -66,6 +66,7 @@ This is the complete list of the supported sites and apps:
 1. Blizzard
 1. BeWelcome
 1. Behance
+1. Bethesda.net
 1. Bet365
 1. Bidoo
 1. Binance
@@ -87,12 +88,14 @@ This is the complete list of the supported sites and apps:
 1. Botlist.space
 1. Box
 1. BoxCryptor
+1. BountySource
 1. Bring!
 1. British Airways
 1. BrowserStack
 1. Buffer
 1. Bungie.net
 1. Buycraft
+1. CA Cert
 1. Cacoo
 1. CafePress
 1. CakeReader
@@ -171,6 +174,7 @@ This is the complete list of the supported sites and apps:
 1. Draft
 1. Drawpile
 1. Dribbble
+1. Drizly
 1. Dropbox
 1. Dropmark
 1. Dropmark
@@ -295,6 +299,7 @@ This is the complete list of the supported sites and apps:
 1. iStudiez
 1. Itch.io
 1. iTunes / Apple ID
+1. ITV.com
 1. Iubenda
 1. JDate.com
 1. Jimdo
@@ -439,6 +444,7 @@ This is the complete list of the supported sites and apps:
 1. OpenShift
 1. OpenStreetMaps
 1. Outlook
+1. OVHcloud UK
 1. Overcast.fm
 1. Overleaf
 1. Overstock
@@ -521,6 +527,7 @@ This is the complete list of the supported sites and apps:
 1. StumbleUpon
 1. Surfshark
 1. SurveyMonkey
+1. Swappa
 1. Taiga
 1. TeamViewer
 1. Technorati
@@ -551,6 +558,7 @@ This is the complete list of the supported sites and apps:
 1. UPS
 1. Uptime Robot
 1. Usersnap
+1. Vans.com
 1. Viber
 1. Vimeo
 1. Vine
