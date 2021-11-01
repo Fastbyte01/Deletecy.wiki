@@ -174,6 +174,7 @@ This is the complete list of the supported sites and apps:
 1. Docker
 1. DocuSign
 1. Doodle
+1. Dr. Martens
 1. Draft
 1. Drawpile
 1. Dribbble
@@ -216,6 +217,7 @@ This is the complete list of the supported sites and apps:
 1. Fandom Wikia
 1. Feedly
 1. Fitbit
+1. Fiverr
 1. Flattr
 1. Flickr
 1. Flipboard
@@ -357,6 +359,9 @@ This is the complete list of the supported sites and apps:
 1. Mailfence
 1. Mailspring
 1. Mapbox
+1. MapMyFitness
+1. MapMyRun
+1. MapMyWalk
 1. Marvel
 1. Massdrop
 1. Mastodon.social
@@ -451,6 +456,7 @@ This is the complete list of the supported sites and apps:
 1. OpenInvest
 1. OpenShift
 1. OpenStreetMaps
+1. OpenWeather
 1. Outlook
 1. Out of Milk
 1. OVHcloud UK
@@ -517,6 +523,7 @@ This is the complete list of the supported sites and apps:
 1. Shein
 1. Shopify
 1. Shutterstock
+1. Signal
 1. Simplenote
 1. Sketchfab
 1. Skillshare
@@ -541,6 +548,7 @@ This is the complete list of the supported sites and apps:
 1. Stripe
 1. Stronghold Kingdoms
 1. StumbleUpon
+1. Synology
 1. Surfshark
 1. SurveyMonkey
 1. Swappa
