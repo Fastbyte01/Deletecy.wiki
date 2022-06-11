@@ -45,6 +45,7 @@ This is the complete list of the supported sites and apps:
 1. Apex Minecraft Hosting
 1. Apple
 1. AppShopper
+1. Arduino
 1. ArmorGames
 1. Artsy
 1. Asgardia.space
@@ -69,6 +70,7 @@ This is the complete list of the supported sites and apps:
 1. BeWelcome
 1. Behance
 1. Bethesda.net
+1. BestBuy
 1. Bet365
 1. Bidoo
 1. Binance
@@ -156,6 +158,7 @@ This is the complete list of the supported sites and apps:
 1. Deezer
 1. Delta Airlines (SkyMiles)
 1. Depositphotos
+1. Deutsche Post
 1. DEV
 1. DeviantArt
 1. Diasp.eu (Diaspora)
@@ -177,6 +180,7 @@ This is the complete list of the supported sites and apps:
 1. Dr. Martens
 1. Draft
 1. Drawpile
+1. Dreamhost
 1. Dribbble
 1. Drizly
 1. Dropbox
@@ -215,6 +219,7 @@ This is the complete list of the supported sites and apps:
 1. Faceit
 1. Facile.it
 1. Fandom Wikia
+1. FedEx
 1. Feedly
 1. Fitbit
 1. Fiverr
@@ -286,6 +291,7 @@ This is the complete list of the supported sites and apps:
 1. Huddle
 1. Hulu
 1. Humble Bundle
+1. Icedrive
 1. ICQ
 1. IFTTT
 1. Intel
@@ -309,6 +315,7 @@ This is the complete list of the supported sites and apps:
 1. iTunes / Apple ID
 1. ITV.com
 1. Iubenda
+1. Jetbrains
 1. JDate.com
 1. Jimdo
 1. Jolla
@@ -354,6 +361,7 @@ This is the complete list of the supported sites and apps:
 1. Lyft
 1. MacUpdate
 1. Magoosh
+1. Mail.ru
 1. Mailbox.org
 1. MailChimp
 1. Mailfence
@@ -493,6 +501,7 @@ This is the complete list of the supported sites and apps:
 1. Proto.io
 1. ProtonMail
 1. ProtonVPN
+1. Prusa
 1. Put.io
 1. Python Package Index (PyPI)
 1. Rail Europe
@@ -519,6 +528,7 @@ This is the complete list of the supported sites and apps:
 1. Scribd
 1. Seagate
 1. Sedo
+1. Sentry
 1. Sellfy
 1. Shein
 1. Shopify
@@ -548,11 +558,13 @@ This is the complete list of the supported sites and apps:
 1. Stripe
 1. Stronghold Kingdoms
 1. StumbleUpon
+1. Sync.com
 1. Synology
 1. Surfshark
 1. SurveyMonkey
 1. Swappa
 1. Taiga
+1. Teamspeak
 1. TeamViewer
 1. Technorati
 1. TED
@@ -598,11 +610,13 @@ This is the complete list of the supported sites and apps:
 1. WhatsApp
 1. Wikipedia
 1. Windscribe
+1. Wire.com
 1. Wish
 1. Wix
 1. Wizards of the Coast
 1. WolframAlpha.com
 1. WordPress.com
+1. Wordpress.org
 1. XDA Developers
 1. Xing
 1. Yahoo!
