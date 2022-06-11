@@ -27,6 +27,8 @@ This is the complete list of the supported sites and apps:
 1. AdvCash
 1. Airbnb
 1. Airdroid
+1. AirVPN
+1. AKAI Professional
 1. Algolia
 1. Alibaba
 1. Aliexpress
@@ -115,6 +117,7 @@ This is the complete list of the supported sites and apps:
 1. Chess.com
 1. ClassPass
 1. CleverReach
+1. ClickUp
 1. CloudConvert
 1. Cloudflare
 1. Club Penguin Rewritten
@@ -221,6 +224,7 @@ This is the complete list of the supported sites and apps:
 1. Fandom Wikia
 1. FedEx
 1. Feedly
+1. Figma
 1. Fitbit
 1. Fiverr
 1. Flattr
@@ -323,6 +327,7 @@ This is the complete list of the supported sites and apps:
 1. Journey
 1. JS Bin
 1. JSFiddle
+1. Kakao
 1. Kaspersky
 1. Keepa
 1. Keeper
@@ -347,7 +352,8 @@ This is the complete list of the supported sites and apps:
 1. Libre.fm
 1. LinkedIn
 1. Linktree
-1. Linus Tech TipsF
+1. Linode
+1. Linus Tech Tips
 1. Listia
 1. LiveJournal
 1. Lobsters
@@ -424,12 +430,14 @@ This is the complete list of the supported sites and apps:
 1. My Fitness Pal
 1. MyAnimeList
 1. MyESET
+1. MyFonts
 1. MyFRITZ!
 1. MySpace
 1. Namecheap
 1. NaNoWriMo
 1. Napster
 1. Native Instruments
+1. Naver
 1. NCBI
 1. Nearpod
 1. Neopets
@@ -462,6 +470,7 @@ This is the complete list of the supported sites and apps:
 1. Opendesktop
 1. OpenDNS
 1. OpenInvest
+1. Opera
 1. OpenShift
 1. OpenStreetMaps
 1. OpenWeather
@@ -509,6 +518,7 @@ This is the complete list of the supported sites and apps:
 1. Quora
 1. Raindrop.io
 1. Rainforest QA
+1. Read the docs
 1. Redbubble
 1. Reddit
 1. Reddit (GDPR)
@@ -532,6 +542,8 @@ This is the complete list of the supported sites and apps:
 1. Sellfy
 1. Shein
 1. Shopify
+1. ShowRSS
+1. Shutterfly
 1. Shutterstock
 1. Signal
 1. Simplenote
@@ -541,6 +553,7 @@ This is the complete list of the supported sites and apps:
 1. Slack
 1. Slashdot
 1. Slideshare
+1. Smule
 1. Snapchat
 1. SoloLearn
 1. Songkick
@@ -550,7 +563,9 @@ This is the complete list of the supported sites and apps:
 1. Speedtest.net
 1. Spotify
 1. Spreadshirt
+1. Squarespace
 1. Stack Overflow / Stack Exchange Accounts
+1. Standard Notes
 1. Starbucks
 1. Statcounter
 1. Steam
@@ -570,8 +585,10 @@ This is the complete list of the supported sites and apps:
 1. TED
 1. Telegram
 1. Threema
+1. Ticktick.com
 1. Tidal
 1. TikTok
+1. Tinder
 1. Todoist
 1. Transifex
 1. TrashMail
@@ -601,6 +618,7 @@ This is the complete list of the supported sites and apps:
 1. VK/ВКонтакте
 1. VSCO
 1. Walmart
+1. Wargaming.net
 1. Wattpad
 1. Waze
 1. We the People
@@ -611,6 +629,7 @@ This is the complete list of the supported sites and apps:
 1. Wikipedia
 1. Windscribe
 1. Wire.com
+1. Wine HQ
 1. Wish
 1. Wix
 1. Wizards of the Coast
