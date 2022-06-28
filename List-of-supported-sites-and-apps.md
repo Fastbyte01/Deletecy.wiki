@@ -109,6 +109,7 @@ This is the complete list of the supported sites and apps:
 1. Canva
 1. Car2go
 1. CareerBuilder.com
+1. Castbox
 1. Cex.io
 1. Change.org
 1. Changelly
@@ -217,6 +218,7 @@ This is the complete list of the supported sites and apps:
 1. Evernote
 1. Exercism
 1. Expedia
+1. ExpressVPN
 1. Facebook
 1. Facebook Messenger
 1. Faceit
@@ -241,6 +243,7 @@ This is the complete list of the supported sites and apps:
 1. Fruux
 1. FXhome
 1. Gamespot
+1. Gasbuddy
 1. Gearbest
 1. Geni
 1. Geocaching
@@ -345,6 +348,8 @@ This is the complete list of the supported sites and apps:
 1. Launchpad
 1. LBRY
 1. League of Legends
+1. Lenovo Forum
+1. Lenovo ID
 1. Leetcode
 1. Letterboxd
 1. LetyShops
@@ -365,6 +370,7 @@ This is the complete list of the supported sites and apps:
 1. Lumosity
 1. Lutris
 1. Lyft
+1. MacRumors
 1. MacUpdate
 1. Magoosh
 1. Mail.ru
@@ -558,6 +564,7 @@ This is the complete list of the supported sites and apps:
 1. SoloLearn
 1. Songkick
 1. Sonos
+1. Sony
 1. SoundCloud
 1. SourceForge
 1. Speedtest.net
@@ -597,6 +604,7 @@ This is the complete list of the supported sites and apps:
 1. TripAdvisor
 1. Tumblr
 1. Tutanota
+1. Twilio
 1. Twitch
 1. Twitter
 1. Typeform
@@ -615,6 +623,7 @@ This is the complete list of the supported sites and apps:
 1. Viber
 1. Vimeo
 1. Vine
+1. Vinted
 1. VK/ВКонтакте
 1. VSCO
 1. Walmart
