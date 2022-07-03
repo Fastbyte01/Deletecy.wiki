@@ -532,6 +532,7 @@ This is the complete list of the supported sites and apps:
 1. Remember The Milk
 1. Revolut
 1. Riot Games
+1. RiseUP
 1. Rockstar Games Social Club
 1. Rosetta Stone
 1. Rotten Tomatoes
