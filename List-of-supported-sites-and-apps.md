@@ -53,6 +53,7 @@ This is the complete list of the supported sites and apps:
 1. Asgardia.space
 1. Ask.fm
 1. Assembla.com
+1. ASUS Webstorage
 1. Aternos
 1. Atlassian
 1. Audiomack
@@ -282,6 +283,7 @@ This is the complete list of the supported sites and apps:
 1. Hack The Box
 1. Hack This Site
 1. Hackaday.io
+1. HBO MAX
 1. Headliner
 1. Headspace
 1. HelpScout
@@ -489,6 +491,7 @@ This is the complete list of the supported sites and apps:
 1. Pandora
 1. Pantheon
 1. PaperKarma
+1. Paramount Plus
 1. Pastebin
 1. Patreon
 1. PayPal
@@ -520,6 +523,7 @@ This is the complete list of the supported sites and apps:
 1. Put.io
 1. Python Package Index (PyPI)
 1. Rail Europe
+1. Renderforest
 1. Quizlet
 1. Quora
 1. Raindrop.io
@@ -534,6 +538,7 @@ This is the complete list of the supported sites and apps:
 1. Riot Games
 1. RiseUP
 1. Rockstar Games Social Club
+1. Roku
 1. Rosetta Stone
 1. Rotten Tomatoes
 1. Rovio
@@ -586,6 +591,7 @@ This is the complete list of the supported sites and apps:
 1. Surfshark
 1. SurveyMonkey
 1. Swappa
+1. T-Mobile
 1. Taiga
 1. Teamspeak
 1. TeamViewer
@@ -593,17 +599,20 @@ This is the complete list of the supported sites and apps:
 1. TED
 1. Telegram
 1. Threema
+1. TicketMaster
 1. Ticktick.com
 1. Tidal
 1. TikTok
 1. Tinder
 1. Todoist
+1. TomTom Go
 1. Transifex
 1. TrashMail
 1. Trello
 1. Trillian
 1. TripAdvisor
 1. Tumblr
+1. Turtl
 1. Tutanota
 1. Twilio
 1. Twitch
