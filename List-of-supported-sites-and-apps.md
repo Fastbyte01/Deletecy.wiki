@@ -200,6 +200,7 @@ This is the complete list of the supported sites and apps:
 1. eBay
 1. EDDB
 1. Edpuzzle
+1. Edraw Software
 1. eDreams
 1. EdX
 1. Element
@@ -355,6 +356,7 @@ This is the complete list of the supported sites and apps:
 1. Leetcode
 1. Letterboxd
 1. LetyShops
+1. LG account
 1. Liberland
 1. Libre.fm
 1. LinkedIn
@@ -650,6 +652,7 @@ This is the complete list of the supported sites and apps:
 1. Wire.com
 1. Wine HQ
 1. Wish
+1. Wise
 1. Wix
 1. Wizards of the Coast
 1. WolframAlpha.com
