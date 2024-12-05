@@ -32,6 +32,7 @@ This is the complete list of the supported sites and apps:
 1. Algolia
 1. Alibaba
 1. Aliexpress
+1. AlternativeTo
 1. Amara
 1. Amazon
 1. Amazon Aws
@@ -50,9 +51,11 @@ This is the complete list of the supported sites and apps:
 1. Arduino
 1. ArmorGames
 1. Artsy
+1. Asana
 1. Asgardia.space
 1. Ask.fm
 1. Assembla.com
+1. Asus
 1. ASUS Webstorage
 1. Aternos
 1. Atlassian
@@ -95,9 +98,11 @@ This is the complete list of the supported sites and apps:
 1. Botlist.space
 1. Box
 1. BoxCryptor
+1. Bravo
 1. BountySource
 1. Bring!
 1. British Airways
+1. Broadcom Support
 1. BrowserStack
 1. Buffer
 1. Bungie.net
@@ -115,6 +120,7 @@ This is the complete list of the supported sites and apps:
 1. Change.org
 1. Changelly
 1. Channel 4
+1. ChatGPT
 1. Chegg
 1. Chess.com
 1. ClassPass
@@ -130,6 +136,7 @@ This is the complete list of the supported sites and apps:
 1. CodeChef
 1. Codeforces
 1. Codenvy
+1. Codeium
 1. CodePen
 1. CodeProject
 1. CodersRank
@@ -304,6 +311,7 @@ This is the complete list of the supported sites and apps:
 1. Icedrive
 1. ICQ
 1. IFTTT
+1. Ikea
 1. Intel
 1. ImageShack
 1. IMDb
@@ -376,6 +384,7 @@ This is the complete list of the supported sites and apps:
 1. Lyft
 1. MacRumors
 1. MacUpdate
+1. Magix
 1. Magoosh
 1. Mail.ru
 1. Mailbox.org
@@ -422,6 +431,7 @@ This is the complete list of the supported sites and apps:
 1. Mi Account
 1. Microsoft Account
 1. Microsoft Office 365
+1. Midjourney
 1. MindMeister
 1. Minecraft
 1. Mint
@@ -477,6 +487,7 @@ This is the complete list of the supported sites and apps:
 1. Odnoklassniki
 1. OkCupid
 1. OneSky
+1. OpenAI
 1. Opendesktop
 1. OpenDNS
 1. OpenInvest
@@ -519,6 +530,7 @@ This is the complete list of the supported sites and apps:
 1. Prezi
 1. ProductHunt
 1. Proto.io
+1. Proton
 1. ProtonMail
 1. ProtonVPN
 1. Prusa
@@ -611,6 +623,8 @@ This is the complete list of the supported sites and apps:
 1. Transifex
 1. TrashMail
 1. Trello
+1. Trenitalia
+1. Trenitalia France
 1. Trillian
 1. TripAdvisor
 1. Tumblr
@@ -637,6 +651,7 @@ This is the complete list of the supported sites and apps:
 1. Vine
 1. Vinted
 1. VK/ВКонтакте
+1. Vueling
 1. VSCO
 1. Walmart
 1. Wargaming.net
