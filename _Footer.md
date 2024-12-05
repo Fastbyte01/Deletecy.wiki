@@ -1,1 +1,1 @@
-Developed with ❤️ by [Giuseppe Pignataro](https://www.giuseppepignataro.eu).
+Developed with ❤️ by [Giuseppe Pignataro](https://www.giuseppep.com).
